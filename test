@@ -1,0 +1,62 @@
+# create online test
+# Create an online alarm
+"""
+from datetime import datetime
+
+now = datetime.now() # current date and time
+
+year = now.strftime("%Y")
+print("year:", year)
+
+month = now.strftime("%m")
+print("month:", month)
+
+day = now.strftime("%d")
+print("day:", day)
+
+time = now.strftime("%H:%M:%S")
+print("time:", time)
+
+date_time = now.strftime("%m/%d/%Y, %H:%M:%S")
+print("date and time:",date_time)	"""
+
+from datetime import datetime
+"""class time:
+    def __init__(self, hour, minute, secound):
+        self.hour = hour
+        self.minute = minute
+        self.secound = secound
+    def analogClockTime(self):
+        Hour, Minute, Secound = self.hour, self.minute, self.secound
+        # 24 hour format
+        hour = Hour.strftime("%H")
+        minute = Minute.strftime("%M")
+        secound = Secound.strftime("%S")
+        print("24 hour format =",hour,":", minute,":", secound)
+    def digitalClockTime(self):
+        # 12 hour format
+        currentTime = self.hour, self.minute, self.secound
+        currentTime = "%I:%M:%S"
+        print("12 hour format = {0}:{1}:{2}".format(hour, minute, secound))
+        AMorPM = currentTime.strfttime("%I:%M:%S" %p )
+        print("Want to know AM or PM? /n ", AMorPM)
+"""
+from datetime import datetime
+class time:
+    def __init__(self, hour, minute, secound):
+        self.hour = hour
+        self.minute = minute
+        self.secound = secound
+    def analogClockTime(self):
+        Hour, Minute, Secound = self.hour, self.minute, self.secound
+        print("24 hour format = {0}:{1}:{2}".format(hour, minute, secound))
+    def digitalClockTime(self):
+        # 12 hour format
+        currentTime = self.hour, self.minute, self.secound
+        currentTime = "%I:%M:%S"
+        print("12 hour format = {0}:{1}:{2}".format(hour, minute, secound))
+        AMorPM = currentTime.strfttime("%I:%M:%S" %p )
+        print("Want to know AM or PM? /n ", AMorPM)
+Time = time(7,00,00)
+Time.analogClockTime()
+Time.digitalClockTime()
